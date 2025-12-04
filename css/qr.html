@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Live QR</title>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav">Live QR (Teacher)</div>
+
+  <section class="card">
+    <h3 id="currentClassTitle">Class: —</h3>
+    <canvas id="qrCanvas"></canvas>
+    <p>Refreshing in <span id="qrTimer">20</span>s</p>
+    <div class="row">
+      <button id="btnStopQR">Stop QR</button>
+    </div>
+  </section>
+
+  <script src="js/db.js"></script>
+  <script src="js/qr.js"></script>
+</body>
+</html>

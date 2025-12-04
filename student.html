@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student Panel</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav">Student Panel</div>
+
+  <section class="card">
+    <h3>Profile</h3>
+    <p><strong>Name:</strong> <span id="stuName">-</span></p>
+    <p><strong>Roll:</strong> <span id="stuRoll">-</span></p>
+    <p><strong>Attendance %:</strong> <span id="stuPercent">-</span></p>
+    <div class="row">
+      <button id="btnOpenScanner">Open QR Scanner</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Attendance History</h3>
+    <table id="historyTable" class="table"></table>
+  </section>
+
+  <section class="card">
+    <h3>Request Leave</h3>
+    <label>From: <input id="leaveFrom" type="date"></label>
+    <label>To: <input id="leaveTo" type="date"></label>
+    <label>Reason: <input id="leaveReason" placeholder="Reason"></label>
+    <div class="row"><button id="btnRequestLeave">Submit Leave Request</button></div>
+  </section>
+
+  <section class="card">
+    <h3>Your Leave Requests</h3>
+    <table id="myLeavesTable" class="table"></table>
+  </section>
+
+  <script src="js/db.js"></script>
+  <script src="js/student.js"></script>
+</body>
+</html>

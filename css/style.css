@@ -1,0 +1,38 @@
+/* Basic clean UI for project */
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #f4f7fb;
+  margin: 0;
+  padding: 18px;
+  color: #222;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+.center { width: 340px; margin: 80px auto; text-align: center; }
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #d6dbe6;
+  box-sizing: border-box;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.row { display:flex; gap:8px; margin-top:8px; }
+.nav { background: #0b1220; color: white; padding: 12px; border-radius: 6px; margin-bottom: 14px; text-align:center; }
+.table { width:100%; border-collapse: collapse; margin-top: 10px; }
+.table th, .table td { padding: 8px; border: 1px solid #eee; text-align:left; }
+.hint { color: #666; font-size: 13px; margin-top: 8px; }

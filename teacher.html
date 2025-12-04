@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Teacher Panel</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav">Teacher Panel</div>
+
+  <section class="card">
+    <h3>Schedule New Class</h3>
+    <input id="className" placeholder="Class name / Subject" />
+    <input id="classDate" type="date" />
+    <input id="classStart" type="time" />
+    <input id="classEnd" type="time" />
+    <div class="row">
+      <button id="btnCreateClass">Create Class</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Scheduled Classes</h3>
+    <table id="scheduleTable" class="table"></table>
+  </section>
+
+  <section class="card">
+    <h3>Live QR Generator</h3>
+    <p>Select a class from the table and click Start QR. Then open the QR page (opens in new tab).</p>
+    <div class="row">
+      <button id="btnOpenQrPage">Open QR Page</button>
+    </div>
+  </section>
+
+  <script src="js/db.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>
